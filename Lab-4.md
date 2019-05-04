@@ -22,14 +22,17 @@ The approach we took to complete this lab 4 were to use our previous Choregraphe
 
 The workflow for our lab 4 were to integrate a speech recognition to our working virtual robot from our previous ICP. The Speech recognition – text box – allow the robot to understand what was said and output a response accordingly.
    
+![](https://github.com/Sang-Ly/Lab-4/blob/master/Lab%204%20image/london.png)
+![](https://github.com/Sang-Ly/Lab-4/blob/master/Lab%204%20image/Kansas.png)
+![](https://github.com/Sang-Ly/Lab-4/blob/master/Lab%204%20image/Missouri.png)
 
 ### Circuit Diagram
 
- 
+![](https://github.com/Sang-Ly/Lab-4/blob/master/Lab%204%20image/circuit%20diagram%201.png) 
 
 This is how we setup our text box for looking up weather in a specify location.
 
- 
+ ![](https://github.com/Sang-Ly/Lab-4/blob/master/Lab%204%20image/circuit%20diagram%202.png)
 This is how we set up our API call to get the weather for a location.
 
 ### Parameter
