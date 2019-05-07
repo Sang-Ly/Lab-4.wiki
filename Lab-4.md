@@ -4,9 +4,9 @@ https://www.youtube.com/watch?v=YcMJ3HKbyVE&feature=youtu.be
 https://github.com/Sang-Ly/Lab-4/tree/master/Lab%204%20sources%20code
 ### Wiki Sang Ly (5)
 https://github.com/Sang-Ly/Lab-4/wiki/Lab-4
-### Gulnoza Khakimova (3)
+### Wiki Gulnoza Khakimova (3)
 https://github.com/Gnkhakimova/CS5590-IoT/wiki/Lab-4
-### Murali Krishna Sai Chukka (2)
+### Wiki Murali Krishna Sai Chukka (2)
 https://github.com/chkrish9/CS5590-IoT-Lab/wiki/Lab4
 
 ### Introduction 
